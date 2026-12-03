@@ -24,11 +24,11 @@
     "@astrojs/markdown-satteri": "0.4.2",
     "@fontsource/fraunces": "5.3.0",
     "@fontsource/inter": "5.3.0",
-    "astro": "7.3.5"
+    "astro": "7.4.7"
   },
   "devDependencies": {
     "@astrojs/check": "0.9.10",
-    "@lhci/cli": "0.16.0",
+    "@lhci/cli": "0.16.1",
     "axe-core": "4.13.0",
     "html-validate": "11.16.0",
     "puppeteer-core": "25.12.0",
